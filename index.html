@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portafolio Eduardo verdugo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Link de salto para accesibilidad -->
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <!-- HEADER: nombre y eslogan -->
+  <header>
+    
+    <h1>EDUARDO VERDUGO </h1>
+    <p><em>DESARROLLADOR FREELANCER WEB <br> crea en tu vida un mundo digital</em></p>
+  </header>
+
+  <!-- NAV: barra de navegación con enlaces internos -->
+  <nav aria-label="Navegación principal">
+    <!-- Enlaces internos  que apuntan a los ids de las secciones -->
+    <a href="#inicio">Inicio</a>
+    <a href="#acerca-de-mi">Acerca de mí</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+     <!-- Enlaces Externos -->
+    <a href=" https://ingenieroedu.github.io/Dom/">Tarea1</a>
+    <a href="https://ingenieroedu.github.io/manejo_datos/">Tarea2</a>
+    <a href="https://ingenieroedu.github.io/mi-tienda-virtual/">Tarea3</a>
+  </nav>
+
+  <!-- MAIN: contenedor principal del contenido -->
+  <main id="main">
+    <!-- Sección de Inicio (puede ser redundante con header pero incluida por requerimiento) -->
+    <section id="inicio" aria-labelledby="inicio-title">
+      <article>
+        <!-- Título de la sección Inicio -->
+        <h2 id="inicio-title">Página de Inicio</h2>
+        <!-- Breve introducción o bienvenida -->
+        <p>Bienvenido a mi portafolio.Aquí encontrarás información sobre mi experiencia, 
+          mis objetivos profesionales y los proyectos en los que trabajo.</p>
+      </article>
+    </section>
+
+    <!-- Sección "Acerca de mí" con un párrafo descriptivo -->
+    <section id="acerca-de-mi" aria-labelledby="acerca-title">
+      <article>
+        <h2 id="acerca-title">Acerca de mí</h2>
+        <!-- Párrafo que describe quién eres y tus objetivos profesionales -->
+        <p>Mi nombre es Eduardo Verdugo tengo 32 años y soy desarrollador web con interés en crear aplicaciones accesibles y de alto rendimiento. Mi objetivo profesional es trabajar en proyectos que mejoren la experiencia del usuario y aporten valor a equipos multidisciplinarios. Actualmente me enfoco en JavaScript, HTML semántico y buenas prácticas de accesibilidad.</p>
+      </article>
+    </section>
+
+    <!-- Sección "Proyectos" con un contenedor div que lista proyectos -->
+    <section id="proyectos" aria-labelledby="proyectos-title">
+      <article>
+        <h2 id="proyectos-title">Proyectos</h2>
+
+        <!-- Contenedor de proyectos (vacío o con plantillas de ejemplo para futuros proyectos) -->
+        <div class="projects" role="list" aria-label="Lista de proyectos futuros">
+          <!-- Cada proyecto puede ser un artículo o una tarjeta dentro del div -->
+          <div class="project-card" role="listitem">
+            <h3>Proyecto 1 (próximo)</h3>
+            <p>Desarrollo una pagina que para un abogado quiere atrer mas clientes para ayudarles con sus problemas legales</p>
+          </div>
+
+          <div class="project-card" role="listitem">
+            <h3>Proyecto 2 (próximo)</h3>
+            <p>Desarrollo proximamenta para una plataforma web para la enseñansa de las matematicas para todos los grados.</p>
+          </div>
+
+          
+        </div>
+      </article>
+    </section>
+
+    <!-- Sección de contacto u otra información adicional -->
+    <section id="contacto" aria-labelledby="contacto-title">
+      <article>
+        <h2 id="contacto-title">Contacto</h2>
+        <p>Correo: <a href="mailto:tuemail@ejemplo.com">jose.verdugo@cesunbc.edu.mx</a></p>
+        
+      </article>
+    </section>
+  </main>
+
+  <!-- FOOTER: información de pie de página -->
+  <footer>
+    <!-- Pie de página con uso de etiqueta semántica -->
+    <p>&copy; <span id="year"></span> Eduardo Verdugo — Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Pequeño script para insertar el año actual (opcional) -->
+  <script>
+    // Inserta el año actual en el footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
